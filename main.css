@@ -1,0 +1,46 @@
+.container {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "menu content"
+    "footer footer";
+  grid-template-columns: 1fr 3fr;
+  gap: 0px;
+  background-color: white;
+  padding: 0px;
+
+}
+
+.container div {
+  background-color: pink;
+  padding: 10px;
+  height: 300px;
+}
+
+.container div.header {
+  background-color: dimgrey;
+  color: white;
+  grid-area: header;
+  text-align: center;
+  height: 200px;
+}
+
+
+.container div.menu {
+  background-color: lightskyblue;
+  grid-area: menu;
+  height: 300px;
+}
+
+.container div.content {
+  background-color: darkgray;
+  grid-area: content;
+  height: 300px;
+}
+
+.container div.footer {
+  background-color: darkred;
+  grid-area: footer;
+  text-align: center;
+  height: 100px;  
+}
